@@ -9,7 +9,7 @@
 
 @font-face {
     font-family: "Inter";
-    src: url("./assets/fonts/inter/inter-variable.ttf") format("truetype");
+    src: url("inter-variable.ttf") format("truetype");
     font-style: normal;
     font-weight: 400 700;
     font-display: swap;
@@ -203,19 +203,19 @@ main {
 }
 
 .stat:nth-child(1)::before {
-    background-image: url("./assets/images/icon-sparkle.svg");
+    background-image: url("icon-sparkle.svg");
 }
 
 .stat:nth-child(2)::before {
-    background-image: url("./assets/images/icon-plus.svg");
+    background-image: url("icon-plus.svg");
 }
 
 .stat:nth-child(3)::before {
-    background-image: url("./assets/images/icon-arrow-right.svg");
+    background-image: url("icon-arrow-right.svg");
 }
 
 .stat:nth-child(4)::before {
-    background-image: url("./assets/images/icon-trending-up.svg");
+    background-image: url("icon-trending-up.svg");
 }
 
 .stat h2 {
